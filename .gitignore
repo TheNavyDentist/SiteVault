@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+*.log
+*.part
+offline_external/
+offline_media/
+sitevault-manifest.json
+sitevault-external-manifest.json
+.sitevault-*/
